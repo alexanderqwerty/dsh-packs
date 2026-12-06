@@ -1,16 +1,16 @@
 # DSH packs
 
-Private source snapshot for reusable DeepSeek Harness packages and profile examples.
+Public, sanitized allowlist snapshot for DeepSeek Harness packages and profile examples.
 
 ## Included
 
 - DSH video bundle in [packages/video](packages/video/README.md).
-- A sanitized video-profile values example in [profiles/video](profiles/video/README.md).
+- Generic video-profile values in [profiles/video](profiles/video/README.md).
 
-This repository intentionally excludes live credentials, DSH auth stores, machine-specific paths, private project specifications, source media, generated renders, deployment state, and unrelated workspace rules. The profile template contains placeholders and must be reviewed and configured locally before use.
+## Public content boundary
 
-## Privacy boundary
+Everything in this repository is public. Only allowlisted source, synthetic test fixtures, and generic configuration placeholders belong here. This export excludes live credentials, DSH auth stores, machine-specific paths, private project specifications, source media, generated renders, deployment state, and unrelated workspace rules.
 
-Keep this repository private. DSH provider credentials and subscription OAuth data belong in the DSH credential store outside the repository; never add .credentials.yaml, .env, tokens, API keys, or private certificates here. The OAuth credential store must remain separate from profile/package files.
+Never add .credentials.yaml, .env files, tokens, API keys, private certificates, home-network configuration, project data, or filled-in profile values. Keep OAuth credentials in the external DSH credential store and keep local paths in private profiles or environment variables.
 
-There is no public export in this repository. Review the allowlist again before changing visibility or creating a public package.
+The profile example contains placeholders; replace them locally before use and do not commit the resulting private values. Public visibility does not itself grant a software license; no license is declared by this repository.
