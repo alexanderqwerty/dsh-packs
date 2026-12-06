@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "sample-video/v1",
+  "format": "lecture",
+  "lecture": "lecture.json",
+  "graphics": "graphics",
+  "registry": "quality-checks.json",
+  "current": "v1",
+  "history": "history.md",
+  "paths": { "server": "/example/server/media", "mac": "/example/client/media" }
+}

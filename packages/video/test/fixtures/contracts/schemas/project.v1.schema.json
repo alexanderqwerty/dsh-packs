@@ -1,0 +1,22 @@
+{
+  "type": "object",
+  "required": ["schema", "id", "format", "lecture", "graphics", "registry", "current", "history"],
+  "properties": {
+    "schema": { "const": 1 },
+    "id": { "type": "string" },
+    "format": { "type": "string" },
+    "lecture": { "type": "string" },
+    "graphics": { "type": "string" },
+    "registry": { "type": "string" },
+    "current": { "type": "string" },
+    "history": { "type": "string" },
+    "paths": {
+      "type": "object",
+      "properties": {
+        "server": { "type": "string" },
+        "mac": { "type": "string" }
+      }
+    }
+  },
+  "additionalProperties": true
+}

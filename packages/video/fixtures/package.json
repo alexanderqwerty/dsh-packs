@@ -1,0 +1,22 @@
+{
+  "name": "dsh-video-remotion-fixture",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Deterministic 2s Remotion fixture for the DSH video runner",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "render": "remotion render src/index.ts Fixture out/video.mp4"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.529",
+    "@remotion/cli": "4.0.529",
+    "@remotion/renderer": "4.0.529",
+    "react": "19.1.10",
+    "react-dom": "19.1.10",
+    "remotion": "4.0.529"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.0",
+    "typescript": "5.7.3"
+  }
+}

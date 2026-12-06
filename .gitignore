@@ -1,0 +1,24 @@
+# Dependencies and generated output
+node_modules/
+packages/*/node_modules/
+**/out/
+**/venv*/
+*.log
+
+# Secrets and credentials
+.env
+.env.*
+**/.credentials.yaml
+**/credentials.json
+**/auth.json
+*.pem
+*.key
+*.p12
+
+# Private project material and generated reviews
+spec/
+**/spec
+review/
+**/review
+**/media/
+**/renders/

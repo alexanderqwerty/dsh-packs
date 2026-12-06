@@ -1,0 +1,48 @@
+{
+  "type": "object",
+  "required": ["schema", "checks", "observations"],
+  "properties": {
+    "schema": { "const": 2 },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "condition", "evidence_expected"],
+        "properties": {
+          "id": { "type": "string" },
+          "condition": { "type": "string" },
+          "evidence_expected": { "type": "string" },
+          "scope": { "type": "string" }
+        }
+      }
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "check_id", "video", "version", "observation", "status", "evidence", "source"],
+        "properties": {
+          "id": { "type": "string" },
+          "check_id": { "type": "string" },
+          "video": { "type": "string" },
+          "version": { "type": "string" },
+          "timecode": { "type": ["string", "null"] },
+          "observation": { "type": "string" },
+          "cause": { "type": ["string", "null"] },
+          "prevention": { "type": ["string", "null"] },
+          "status": { "enum": ["open", "fixed", "verified"] },
+          "evidence": { "type": "array", "items": { "type": "string" } },
+          "source": {
+            "type": "object",
+            "required": ["session", "date"],
+            "properties": {
+              "session": { "type": "string" },
+              "date": { "type": "string" },
+              "thread_title": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

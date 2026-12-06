@@ -1,0 +1,10 @@
+# Values only; apply them to the existing tool-video config locally.
+brainRoot: /path/to/project-root
+schemasRoot: /path/to/contracts/schemas
+mediaRoot: /path/to/source-media
+catalogPath: /path/to/catalog.json
+outRoot: /path/to/local-output
+rvmPython: /path/to/python-with-cuda-runtime
+compositeScript: /path/to/local-composite-script.py
+protectedOutputRoots:
+  - /path/to/read-only-source-media

@@ -1,0 +1,10 @@
+{
+  "schema": 2,
+  "checks": [
+    { "id": "SYN-001", "condition": "A sample visual remains readable", "evidence_expected": "A synthetic screenshot", "scope": "sample" },
+    { "id": "SYN-002", "condition": "A sample transition is continuous", "evidence_expected": "Two adjacent synthetic frames", "scope": "sample" }
+  ],
+  "observations": [
+    { "id": "OBS-SYN-001-01", "check_id": "SYN-001", "video": "sample-video", "version": "v1", "timecode": "00:01", "observation": "Synthetic observation for unit tests", "cause": null, "prevention": null, "status": "open", "evidence": [], "source": { "session": "synthetic-test", "date": "2026-01-01" } }
+  ]
+}
